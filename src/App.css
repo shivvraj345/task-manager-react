@@ -1,38 +1,160 @@
-.App {
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f0f4f8;
+  min-height: 100vh;
+}
+
+.app {
+  display: flex;
+  justify-content: center;
+  padding: 40px 16px;
+}
+
+.container {
+  background: white;
+  border-radius: 12px;
+  padding: 32px;
+  width: 100%;
+  max-width: 540px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+h1 {
+  font-size: 24px;
+  color: #1a3c5e;
+  margin-bottom: 24px;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.input-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.input-row input {
+  flex: 1;
+  padding: 10px 14px;
+  border: 1.5px solid #d0d7de;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.2s;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.input-row input:focus {
+  border-color: #1a3c5e;
+}
+
+.btn-add {
+  padding: 10px 20px;
+  background: #1a3c5e;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.btn-add:hover { background: #14304e; }
+
+.stats {
+  font-size: 13px;
+  color: #888;
+  margin-bottom: 16px;
+  text-align: right;
+}
+
+.task-list {
+  list-style: none;
   display: flex;
   flex-direction: column;
+  gap: 10px;
+}
+
+.empty {
+  text-align: center;
+  color: #aaa;
+  font-size: 14px;
+  margin-top: 20px;
+}
+
+.task-item {
+  background: #f8fafc;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 12px 14px;
+  transition: 0.2s;
+}
+
+.task-item.done {
+  background: #f0fdf4;
+  border-color: #86efac;
+}
+
+.task-row {
+  display: flex;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  gap: 10px;
+}
+
+.task-text {
+  flex: 1;
+  font-size: 14px;
+  color: #1a1a1a;
+}
+
+.task-item.done .task-text {
+  text-decoration: line-through;
+  color: #aaa;
+}
+
+.edit-row {
+  display: flex;
+  gap: 8px;
+}
+
+.edit-row input {
+  flex: 1;
+  padding: 8px 12px;
+  border: 1.5px solid #1a3c5e;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+}
+
+.btn-edit {
+  padding: 6px 12px;
+  background: #e0f2fe;
+  color: #0369a1;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.btn-delete {
+  padding: 6px 12px;
+  background: #fee2e2;
+  color: #dc2626;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.btn-save {
+  padding: 6px 14px;
+  background: #1a3c5e;
   color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: pointer;
 }
